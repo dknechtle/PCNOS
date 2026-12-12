@@ -1,0 +1,2 @@
+# Knowledge Manifest
+Required: three System Constitution files, Prompt Register, all individual prompt files, Daily Log, Interruption Recovery, Decision and Commitment Record. Optional sensitive medical context: neurological profile and analyses only if you approve the platform handling. Never upload identifiable client data without authorization. Record uploaded filename, version, date and replacement date.

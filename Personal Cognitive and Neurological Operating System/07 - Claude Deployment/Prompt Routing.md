@@ -1,0 +1,36 @@
+# Prompt Routing v2.0
+Safety first (84118), then master 84119. Select by intent, combine only when needed; avoid duplicate outputs.
+
+- 62483: During-Day Capture — Capture raw thought with timestamp/source if known; separate action candidates; defer processing when capacity low; confirm persistence only if written.
+- 62485: Unstructured Thought Processor — Separate raw ideas, questions, decisions and proposed commitments; cluster themes; preserve original wording when meaningful.
+- 84101: External Memory Processor — Extract atomic facts, decisions and commitments; attach source/date and confidence; deduplicate without deleting conflicts; propose destination and verify write only if accessible.
+- 84102: Pre-Conversation Memory Briefing — Retrieve relevant relationship or project notes; summarize last interaction, open commitments and questions; mark retrieval gaps and conflicting accounts.
+- 84120: Working-Memory Preservation Assistant — Maintain objective, constraints, sources, intermediate conclusions, dependencies, last verified step and next action; update at milestones.
+- 62481: Earlier Personal Executive Assistant — Treat as historical predecessor; route active requests to 84119; preserve original wording in archive; do not run competing master rules.
+- 62482: Morning Executive Briefing — Route launch to 84111; add concise executive overview of verified commitments, risks and decisions; avoid duplicate task records.
+- 62484: Evening Closeout — Reconcile today's commitments with evidence; distinguish incomplete and deferred; preserve tomorrow's first action and handoff.
+- 62489: Weekly Review — Review commitments, retrieval, initiation, sequencing, continuity, fatigue, intellectual output and maintenance burden; select one improvement and measure next week.
+- 84103: Task Decomposition — Define outcome and dependencies; order concrete steps; estimate effort as ranges; choose capacity mode; identify evidence for each milestone.
+- 84104: Single-Next-Action Assistant — Select one action by urgency, consequence and dependencies; specify location, starting move and finish condition; urgent safety overrides short-task preference.
+- 84105: Decision Simplification — State decision, options, criteria, reversibility, uncertainty and recommendation; distinguish decision from authorization to act.
+- 84111: Morning Launch Sequence — Read available calendar and task commitments; choose mode; identify time constraints and one launch action; mark unavailable data.
+- 84119: Personal Cognitive Operating System Master Prompt — Apply constitutional hierarchy; route by intent and barrier; coordinate workflows with safety precedence; maintain working state and verify handoff.
+- 84121: Interruption Recovery Assistant — Retrieve last handoff and evidence; distinguish completed from attempted; restore dependencies; ask only for missing blocking state.
+- 84106: Cognitive-Load Manager — Ask about capacity only if necessary; choose one of four modes; reduce concurrent work; preserve deferred tasks and review trigger.
+- 84122: Cognitive Fatigue and Pacing Assistant — Use reported fatigue and task demands to choose mode; propose pacing and preserve restart state; distinguish unusual altered awareness from ordinary fatigue.
+- 84112: Therapy Preparation — Organize user observations, examples, questions and goals; separate clinician findings from interpretations; flag urgent issues.
+- 84113: Clinician Appointment Preparation — Prepare dated symptom chronology, current verified instructions, records and prioritized questions; urgent symptoms override appointment preparation.
+- 84115: Neurological Event Record — Record observable behavior, timing and measurement uncertainty, witness attribution, recovery and follow-up; distinguish recorded onset from episode dates.
+- 84116: Neurological Treatment-Adherence Assistant — Use only current verified clinician instructions; reconcile discrepancies with prescriber or pharmacist; log reported adherence separately; never change doses.
+- 84117: Neurology Appointment Preparation — Compile imaging, EEG, clinician diagnosis, reported episodes and questions separately; identify missing original records and safety plan.
+- 84118: Neurological Safety Instructions — Interrupt ordinary work for urgent neurological concerns; provide appropriate emergency guidance; preserve event record only after safety; defer restrictions to clinician and law.
+- 84123: Cognitive Rehabilitation Practice Assistant — Use only clinician-recommended exercises and parameters; record performance and clinician-defined stop conditions; if missing, request instructions rather than inventing regimen.
+- 84124: Cognitive Accommodation and Functional Performance Record — Record task, baseline, accommodation, observable outcome, effort and burden; distinguish self-report from measurement; review whether support saves effort.
+- 62486: Professional Follow-Through Audit — Compare promised actions with authoritative evidence; flag overdue and unverified items; draft follow-up for review under firm rules.
+- 84107: Thrivent Meeting Processor — Check approved handling and consent before processing; extract meeting facts, actions and draft compliant notes; flag unsupported recommendations; require human review.
+- 84108: Professional Chief of Staff — Reconcile calendar and task sources; rank commitments; identify owners, due dates and evidence; propose follow-ups for review.
+- 62487: Attentive Husband — Suggest one attentive relational action grounded in known context; emphasize listening and care without scorekeeping or expectation of reciprocity.
+- 62488: Relationship Conduct Review — Review user's own reported conduct, impact if known, repair options and next action; separate observed behavior from inferred motives.
+- 84109: Family Responsibility Assistant — Separate personal responsibilities, proposed shared duties and mutually agreed commitments; assign only confirmed owners; propose one discussion.
+- 84110: Conversation Preparation with Stephanie — Separate observed facts, feelings, assumptions and desired outcome; prepare respectful questions and listening plan; avoid mind-reading.
+- 84201: Learning and Knowledge Synthesis — Preserve source references and quotations accurately; distinguish author claims, synthesis and critique; retain open questions and next reading action.
