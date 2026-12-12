@@ -96,7 +96,10 @@ if __name__ == "__main__":
     vault = sys.argv[1]
     found = check(vault)
     links = unresolved_links(vault)
-    personal_present = all(os.path.isdir(os.path.join(vault, d)) for d in PERSONAL_FOLDERS)
+    personal_present = all(
+        any(n.endswith(".md") and n != "README.md" for n in os.listdir(os.path.join(vault, d)))
+        for d in PERSONAL_FOLDERS if os.path.isdir(os.path.join(vault, d))
+    ) and all(os.path.isdir(os.path.join(vault, d)) for d in PERSONAL_FOLDERS)
     if personal_present:
         found += ["broken link " + l for l in links]
     else:
