@@ -116,6 +116,10 @@ Done when: David has cloned the repo on the iMac, the personal folders sit in pl
 - Any connection to calendar, task manager, email, Salesforce or other external systems. The package requires authorization before external actions and forbids autonomous Salesforce changes.
 - Verifying medical records. Implementation Roadmap step 1 is David's own task with his clinicians, and it runs in parallel with this build. Nothing in this build waits on it, and nothing in it should delay medical care.
 
+## 4a. Deployment edition (added 2026-12-12)
+
+PCNOS_Claude_Installation_Package_v2.0 repackages the same v2.0 vault (byte-identical) for Claude: project instructions without the header, 10 consolidated knowledge files, optional private knowledge, an initialization prompt and a packaging audit. The repo now generates that layout from the vault (`scripts/build_claude_bundle.py`, default layout) instead of storing the consolidated files, so they cannot drift from the vault. The package's personal-record content (`05_Responsibilities.md` and `03_OPTIONAL_PRIVATE_KNOWLEDGE/`) is only generated on David's machine with `--include-personal` and never committed.
+
 ## 5. Decisions (made 2026-12-12)
 
 1. **Repository visibility.** David will make the repository private when he is back at his iMac. Until then the work runs here, and David chose to import the system files while the repository is still public. Personal-record folders stay out of Git either way.
