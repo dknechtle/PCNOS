@@ -18,7 +18,7 @@ LABEL = {"pass": "Pass", "fail": "Fail", "not-run": "Not run"}
 
 def results(tests_dir):
     out = {}
-    for f in sorted(glob.glob(os.path.join(tests_dir, "*.md"))):
+    for f in sorted(glob.glob(os.path.join(tests_dir, "[0-9][0-9][0-9][0-9][0-9].md"))):
         text = open(f, encoding="utf-8").read()
         pid = os.path.basename(f)[:5]
         verdict = re.search(r'^verdict: (\S+)', text, re.M)
