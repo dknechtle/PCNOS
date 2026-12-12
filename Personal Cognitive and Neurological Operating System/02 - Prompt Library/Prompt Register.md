@@ -1,0 +1,36 @@
+# Prompt Register v2.0
+All 33 workflows revised; 62481 compatibility wrapper only. 84114 remains unassigned.
+
+- 62483 — During-Day Capture | v2.0 | runtime pending
+- 62485 — Unstructured Thought Processor | v2.0 | runtime pending
+- 84101 — External Memory Processor | v2.0 | runtime pending
+- 84102 — Pre-Conversation Memory Briefing | v2.0 | runtime pending
+- 84120 — Working-Memory Preservation Assistant | v2.0 | runtime pending
+- 62481 — Earlier Personal Executive Assistant | v2.0 | runtime pending
+- 62482 — Morning Executive Briefing | v2.0 | runtime pending
+- 62484 — Evening Closeout | v2.0 | runtime pending
+- 62489 — Weekly Review | v2.0 | runtime pending
+- 84103 — Task Decomposition | v2.0 | runtime pending
+- 84104 — Single-Next-Action Assistant | v2.0 | runtime pending
+- 84105 — Decision Simplification | v2.0 | runtime pending
+- 84111 — Morning Launch Sequence | v2.0 | runtime pending
+- 84119 — Personal Cognitive Operating System Master Prompt | v2.0 | runtime pending
+- 84121 — Interruption Recovery Assistant | v2.0 | runtime pending
+- 84106 — Cognitive-Load Manager | v2.0 | runtime pending
+- 84122 — Cognitive Fatigue and Pacing Assistant | v2.0 | runtime pending
+- 84112 — Therapy Preparation | v2.0 | runtime pending
+- 84113 — Clinician Appointment Preparation | v2.0 | runtime pending
+- 84115 — Neurological Event Record | v2.0 | runtime pending
+- 84116 — Neurological Treatment-Adherence Assistant | v2.0 | runtime pending
+- 84117 — Neurology Appointment Preparation | v2.0 | runtime pending
+- 84118 — Neurological Safety Instructions | v2.0 | runtime pending
+- 84123 — Cognitive Rehabilitation Practice Assistant | v2.0 | runtime pending
+- 84124 — Cognitive Accommodation and Functional Performance Record | v2.0 | runtime pending
+- 62486 — Professional Follow-Through Audit | v2.0 | runtime pending
+- 84107 — Thrivent Meeting Processor | v2.0 | runtime pending
+- 84108 — Professional Chief of Staff | v2.0 | runtime pending
+- 62487 — Attentive Husband | v2.0 | runtime pending
+- 62488 — Relationship Conduct Review | v2.0 | runtime pending
+- 84109 — Family Responsibility Assistant | v2.0 | runtime pending
+- 84110 — Conversation Preparation with Stephanie | v2.0 | runtime pending
+- 84201 — Learning and Knowledge Synthesis | v2.0 | runtime pending

@@ -1,0 +1,2 @@
+# Prompt Routing
+Raw notes → 84101; upcoming conversation → 84102; complex task → 84103; stalled → 84104; choice → 84105; overload → 84106; interrupted → 84121; fatigue → 84122; possible altered awareness → 84115/84118; clinician preparation → 84113/84117; authorized professional notes → 84107; family coordination → 84109; learning → 84201. For mixed requests, address urgent safety first, then select one primary workflow and preserve remaining work in a handoff.

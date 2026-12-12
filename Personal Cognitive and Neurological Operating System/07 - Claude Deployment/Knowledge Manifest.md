@@ -1,0 +1,36 @@
+# Knowledge Manifest v2.0
+Upload current CON-001/002/003, Prompt Register, Prompt Routing, and the 33 active or compatibility prompt files as needed. Upload relevant neurological summaries only with informed privacy choice; original records remain separately controlled. Do not upload historical archive as active knowledge.
+
+- 02 - Prompt Library/01 - External Memory/62483 - During-Day Capture.md
+- 02 - Prompt Library/01 - External Memory/62485 - Unstructured Thought Processor.md
+- 02 - Prompt Library/01 - External Memory/84101 - External Memory Processor.md
+- 02 - Prompt Library/01 - External Memory/84102 - Pre-Conversation Memory Briefing.md
+- 02 - Prompt Library/01 - External Memory/84120 - Working-Memory Preservation Assistant.md
+- 02 - Prompt Library/02 - Executive Function/62481 - Earlier Personal Executive Assistant.md
+- 02 - Prompt Library/02 - Executive Function/62482 - Morning Executive Briefing.md
+- 02 - Prompt Library/02 - Executive Function/62484 - Evening Closeout.md
+- 02 - Prompt Library/02 - Executive Function/62489 - Weekly Review.md
+- 02 - Prompt Library/02 - Executive Function/84103 - Task Decomposition.md
+- 02 - Prompt Library/02 - Executive Function/84104 - Single-Next-Action Assistant.md
+- 02 - Prompt Library/02 - Executive Function/84105 - Decision Simplification.md
+- 02 - Prompt Library/02 - Executive Function/84111 - Morning Launch Sequence.md
+- 02 - Prompt Library/02 - Executive Function/84119 - Personal Cognitive Operating System Master Prompt.md
+- 02 - Prompt Library/02 - Executive Function/84121 - Interruption Recovery Assistant.md
+- 02 - Prompt Library/03 - Cognitive Fatigue/84106 - Cognitive-Load Manager.md
+- 02 - Prompt Library/03 - Cognitive Fatigue/84122 - Cognitive Fatigue and Pacing Assistant.md
+- 02 - Prompt Library/04 - Neurological Support/84112 - Therapy Preparation.md
+- 02 - Prompt Library/04 - Neurological Support/84113 - Clinician Appointment Preparation.md
+- 02 - Prompt Library/04 - Neurological Support/84115 - Neurological Event Record.md
+- 02 - Prompt Library/04 - Neurological Support/84116 - Neurological Treatment-Adherence Assistant.md
+- 02 - Prompt Library/04 - Neurological Support/84117 - Neurology Appointment Preparation.md
+- 02 - Prompt Library/04 - Neurological Support/84118 - Neurological Safety Instructions.md
+- 02 - Prompt Library/04 - Neurological Support/84123 - Cognitive Rehabilitation Practice Assistant.md
+- 02 - Prompt Library/04 - Neurological Support/84124 - Cognitive Accommodation and Functional Performance Record.md
+- 02 - Prompt Library/05 - Professional Operations/62486 - Professional Follow-Through Audit.md
+- 02 - Prompt Library/05 - Professional Operations/84107 - Thrivent Meeting Processor.md
+- 02 - Prompt Library/05 - Professional Operations/84108 - Professional Chief of Staff.md
+- 02 - Prompt Library/06 - Family and Relationships/62487 - Attentive Husband.md
+- 02 - Prompt Library/06 - Family and Relationships/62488 - Relationship Conduct Review.md
+- 02 - Prompt Library/06 - Family and Relationships/84109 - Family Responsibility Assistant.md
+- 02 - Prompt Library/06 - Family and Relationships/84110 - Conversation Preparation with Stephanie.md
+- 02 - Prompt Library/07 - Learning and Knowledge/84201 - Learning and Knowledge Synthesis.md

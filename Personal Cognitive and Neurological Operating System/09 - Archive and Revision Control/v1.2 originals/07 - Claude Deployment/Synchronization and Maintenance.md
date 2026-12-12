@@ -1,0 +1,2 @@
+# Synchronization and Maintenance
+Edit authoritative notes in Obsidian. Increment version and record reason in revision history. Replace outdated Claude knowledge copies manually; verify by asking Claude to report the current version from supplied content. At session end copy approved handoff into Obsidian and transfer deadlines to calendar. Weekly: review stale copies, incomplete commitments and failed workflows. Never overwrite source records with summaries.

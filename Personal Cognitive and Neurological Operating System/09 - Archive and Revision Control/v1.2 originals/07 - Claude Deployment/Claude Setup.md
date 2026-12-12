@@ -1,0 +1,2 @@
+# Claude Setup
+Create a private Claude Project. Paste [[Claude Project Instructions]] into Project Instructions. Upload the files listed in [[Knowledge Manifest]] if privacy settings and policies permit. Start a chat with a test task; compare output against [[Validation Tests]]. Keep original records in Obsidian and refresh uploaded copies manually when revised. Do not assume automatic synchronization.

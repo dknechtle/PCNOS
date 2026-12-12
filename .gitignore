@@ -1,0 +1,19 @@
+# Personal and health records: local only, never in Git.
+/Personal Cognitive and Neurological Operating System/01 - Neurological Profile/*
+/Personal Cognitive and Neurological Operating System/04 - Personal Responsibilities/*
+/Personal Cognitive and Neurological Operating System/06 - Neurological and Cognitive Analyses/*
+/Personal Cognitive and Neurological Operating System/08 - Primary Source Documents/*
+!/Personal Cognitive and Neurological Operating System/01 - Neurological Profile/README.md
+!/Personal Cognitive and Neurological Operating System/04 - Personal Responsibilities/README.md
+!/Personal Cognitive and Neurological Operating System/06 - Neurological and Cognitive Analyses/README.md
+!/Personal Cognitive and Neurological Operating System/08 - Primary Source Documents/README.md
+
+# Obsidian per-device state
+.obsidian/workspace*
+.obsidian/cache
+.trash/
+
+# Build output and local test results
+dist/
+__pycache__/
+.DS_Store

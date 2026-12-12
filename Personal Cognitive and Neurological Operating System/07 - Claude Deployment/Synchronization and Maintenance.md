@@ -1,0 +1,2 @@
+# Synchronization and Maintenance v2.0
+Obsidian is authoritative. On revision, preserve old version locally, update register, manually replace affected Claude knowledge files, and confirm retrieval of the new version. Remove obsolete active copies to avoid conflicting instructions. Do not claim automatic synchronization. Retest affected workflows and shared safety gates. Review maintenance burden weekly.
