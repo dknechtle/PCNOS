@@ -120,6 +120,8 @@ Done when: David has cloned the repo on the iMac, the personal folders sit in pl
 
 PCNOS_Claude_Installation_Package_v2.0 repackages the same v2.0 vault (byte-identical) for Claude: project instructions without the header, 10 consolidated knowledge files, optional private knowledge, an initialization prompt and a packaging audit. The repo now generates that layout from the vault (`scripts/build_claude_bundle.py`, default layout) instead of storing the consolidated files, so they cannot drift from the vault. The package's personal-record content (`05_Responsibilities.md` and `03_OPTIONAL_PRIVATE_KNOWLEDGE/`) is only generated on David's machine with `--include-personal` and never committed.
 
+Decision 2026-12-12: the upload bundle leaves out each workflow's acceptance-test section by default, so tests in the Claude Project are blind to their pass criteria. `--with-test-criteria` reproduces the package exactly.
+
 ## 5. Decisions (made 2026-12-12)
 
 1. **Repository visibility.** David will make the repository private when he is back at his iMac. Until then the work runs here, and David chose to import the system files while the repository is still public. Personal-record folders stay out of Git either way.

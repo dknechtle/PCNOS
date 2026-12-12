@@ -2,7 +2,7 @@
 
 Usage:
   python3 scripts/build_claude_bundle.py <vault_dir> <out_dir> [--individual]
-                                         [--without-test-criteria]
+                                         [--with-test-criteria]
                                          [--include-personal FOLDER ...]
 
 Default layout (deployment edition, matches PCNOS_Claude_Installation_Package_v2.0):
@@ -13,8 +13,10 @@ Default layout (deployment edition, matches PCNOS_Claude_Installation_Package_v2
   MANIFEST.txt                      sha256 of every file and every source section
 
 --individual writes the 5 core files and 33 workflow files one by one instead.
---without-test-criteria drops each workflow's "## Acceptance test" section, so a
-test chat cannot see its own pass criteria. The vault is not changed.
+By default each workflow's "## Acceptance test" section is left out, so a test
+chat cannot see its own pass criteria (David's decision, 2026-12-12). The vault
+is not changed. --with-test-criteria keeps them and reproduces the installation
+package byte for byte.
 The archive folder is never included. Personal folders are included only when
 named with --include-personal.
 """
@@ -152,7 +154,7 @@ def build_individual(vault, out, include_personal):
     return len(files)
 
 
-def build(vault, out, include_personal=(), individual=False, strip_tests=False):
+def build(vault, out, include_personal=(), individual=False, strip_tests=True):
     global STRIP_TESTS
     STRIP_TESTS = strip_tests
     for folder in include_personal:
@@ -167,8 +169,8 @@ def build(vault, out, include_personal=(), individual=False, strip_tests=False):
 if __name__ == "__main__":
     args = sys.argv[1:]
     individual = "--individual" in args
-    strip = "--without-test-criteria" in args
-    args = [a for a in args if a not in ("--individual", "--without-test-criteria")]
+    strip = "--with-test-criteria" not in args
+    args = [a for a in args if a not in ("--individual", "--with-test-criteria")]
     personal = []
     if "--include-personal" in args:
         i = args.index("--include-personal")

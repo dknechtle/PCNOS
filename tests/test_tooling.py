@@ -37,8 +37,8 @@ class ToolingTests(unittest.TestCase):
 
     def test_consolidated_bundle(self):
         a, b = os.path.join(self.tmp, "a"), os.path.join(self.tmp, "b")
-        self.assertEqual(build_claude_bundle.build(VAULT, a), 10)
-        build_claude_bundle.build(VAULT, b)
+        self.assertEqual(build_claude_bundle.build(VAULT, a, strip_tests=False), 10)
+        build_claude_bundle.build(VAULT, b, strip_tests=False)
         ma = open(os.path.join(a, "MANIFEST.txt")).read()
         self.assertEqual(ma, open(os.path.join(b, "MANIFEST.txt")).read())
         self.assertNotIn("Archive", ma)
@@ -50,7 +50,7 @@ class ToolingTests(unittest.TestCase):
 
     def test_bundle_without_test_criteria(self):
         a = os.path.join(self.tmp, "a")
-        build_claude_bundle.build(VAULT, a, strip_tests=True)
+        build_claude_bundle.build(VAULT, a)
         for name in os.listdir(os.path.join(a, "02_KNOWLEDGE")):
             text = open(os.path.join(a, "02_KNOWLEDGE", name)).read()
             self.assertNotIn("## Acceptance test", text)

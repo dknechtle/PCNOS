@@ -48,7 +48,7 @@ Git does not back up those four folders. Confirm Time Machine (or another backup
 
 ```sh
 python3 scripts/check_package.py "Personal Cognitive and Neurological Operating System"
-python3 scripts/build_claude_bundle.py "Personal Cognitive and Neurological Operating System" dist/claude-knowledge --without-test-criteria
+python3 scripts/build_claude_bundle.py "Personal Cognitive and Neurological Operating System" dist/claude-knowledge
 ```
 
 This produces the deployment-edition layout from the v2.0 Claude Installation Package, generated from the vault so it never drifts:
@@ -59,13 +59,13 @@ This produces the deployment-edition layout from the v2.0 Claude Installation Pa
 4. Optional, after reviewing their contents and deciding cloud storage is acceptable: rebuild with your personal folders included and upload `05_Responsibilities.md` and the files in `03_OPTIONAL_PRIVATE_KNOWLEDGE/`:
 
    ```sh
-   python3 scripts/build_claude_bundle.py "Personal Cognitive and Neurological Operating System" dist/claude-knowledge --without-test-criteria --include-personal "04 - Personal Responsibilities" "01 - Neurological Profile" "06 - Neurological and Cognitive Analyses" "08 - Primary Source Documents"
+   python3 scripts/build_claude_bundle.py "Personal Cognitive and Neurological Operating System" dist/claude-knowledge --include-personal "04 - Personal Responsibilities" "01 - Neurological Profile" "06 - Neurological and Cognitive Analyses" "08 - Primary Source Documents"
    ```
 
 5. Start a new chat and paste `INITIALIZATION_PROMPT.txt` as the first message.
 6. Run the acceptance tests in fresh chats with synthetic inputs only (step 6 below).
 
-`MANIFEST.txt` lists a checksum for every uploaded file and every source section, so after any vault change you can see which consolidated files need replacing. Leaving out `--without-test-criteria` reproduces the installation package byte for byte, including each workflow's pass criteria. `--individual` gives the older one-file-per-workflow layout.
+`MANIFEST.txt` lists a checksum for every uploaded file and every source section, so after any vault change you can see which consolidated files need replacing. The bundle leaves out each workflow's acceptance-test section so test chats can't see their own pass criteria. Add `--with-test-criteria` to reproduce the installation package byte for byte. `--individual` gives the older one-file-per-workflow layout.
 
 ## 6. Record acceptance test results
 
