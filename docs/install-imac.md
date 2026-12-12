@@ -12,8 +12,8 @@ In Terminal:
 
 ```sh
 cd ~/Documents
-git clone https://github.com/dknechtle/pcnos.git
-cd pcnos
+git clone https://github.com/dknechtle/PCNOS.git
+cd PCNOS
 git config core.hooksPath .githooks
 ```
 
@@ -30,7 +30,7 @@ The personal records are the four folders that are not in Git:
 
 1. On the phone, open the Files app and find the copy of `Personal_Cognitive_Operating_System_v2.0.zip` (or the unzipped folder).
 2. AirDrop it to the iMac. It lands in `~/Downloads`.
-3. Unzip it by double-clicking, then copy only the four folders above into `~/Documents/pcnos/Personal Cognitive and Neurological Operating System/`. Replace the placeholder README in each folder when asked.
+3. Unzip it by double-clicking, then copy only the four folders above into `~/Documents/PCNOS/Personal Cognitive and Neurological Operating System/`. Replace the placeholder README in each folder when asked.
 4. Check that Git ignores them:
 
    ```sh
@@ -42,7 +42,7 @@ The personal records are the four folders that are not in Git:
 
 ## 4. Back up the personal records
 
-Git does not back up those four folders. Confirm Time Machine (or another backup) covers `~/Documents/pcnos`.
+Git does not back up those four folders. Confirm Time Machine (or another backup) covers `~/Documents/PCNOS`.
 
 ## 5. Build the Claude upload bundle
 

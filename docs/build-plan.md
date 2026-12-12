@@ -53,7 +53,7 @@ Steps 1 to 5 can be done here in the cloud; step 6 happens on the iMac.
 
 Produces:
 - The vault folder (`Personal Cognitive and Neurological Operating System/`) with the numbered folder structure.
-- `.gitignore` that excludes `01 - Neurological Profile/`, `vault/04 - Personal Responsibilities/`, `vault/06 - Neurological and Cognitive Analyses/`, `vault/08 - Primary Source Documents/`, `.obsidian/workspace*`, `dist/` and OS files.
+- `.gitignore` that excludes `01 - Neurological Profile/`, `04 - Personal Responsibilities/`, `06 - Neurological and Cognitive Analyses/`, `08 - Primary Source Documents/`, `.obsidian/workspace*`, `dist/` and OS files.
 - A `README.md` for each excluded folder stating "kept local only" so the vault links still have a landing page.
 - A pre-commit check (`scripts/privacy_guard.py`) that fails if a file under an excluded folder is staged, or if staged text matches a short deny list David controls locally (kept outside the repo).
 - Repo `README.md` that states what the project is and how to install it, with no personal details.
@@ -64,7 +64,7 @@ Done when: a test commit that adds a file to an excluded folder is rejected.
 
 Produces:
 - The constitution, prompt library, operating templates, deployment docs, development docs and archive copied in unchanged from the v2.0 archive, in a commit labelled "Import v2.0 as received".
-- `vault/05 - System Development/Revision History.md` gets one new line recording the import (date, source archive, no content changes).
+- `05 - System Development/Revision History.md` gets one new line recording the import (date, source archive, no content changes).
 
 Done when: a byte-for-byte diff between the repo and the archive shows only the excluded folders missing.
 
