@@ -1,6 +1,6 @@
 # PCNOS first build plan
 
-Status: Proposed, for review
+Status: Decisions made 2026-12-12; steps 1 to 5 built, step 6 waiting on David at the iMac
 Date: 2026-12-12
 Source material: the v2.0 package (`Personal_Cognitive_Operating_System_v2.0.zip`), the Claude Project Instructions v2.0 and the Constitutional Compliance Register v2.0.
 
@@ -47,13 +47,13 @@ The package mixes generic system design with personal material. The repository i
 
 ## 3. Build steps
 
-Each step is one pull request. Steps 1 to 5 can be done here in the cloud; step 6 happens on the iMac.
+Steps 1 to 5 can be done here in the cloud; step 6 happens on the iMac.
 
 ### Step 1. Repository skeleton and privacy guard
 
 Produces:
-- `vault/` as the root for vault-compatible content, with the numbered folder structure.
-- `.gitignore` that excludes `vault/01 - Neurological Profile/`, `vault/04 - Personal Responsibilities/`, `vault/06 - Neurological and Cognitive Analyses/`, `vault/08 - Primary Source Documents/`, `.obsidian/workspace*`, `dist/` and OS files.
+- The vault folder (`Personal Cognitive and Neurological Operating System/`) with the numbered folder structure.
+- `.gitignore` that excludes `01 - Neurological Profile/`, `vault/04 - Personal Responsibilities/`, `vault/06 - Neurological and Cognitive Analyses/`, `vault/08 - Primary Source Documents/`, `.obsidian/workspace*`, `dist/` and OS files.
 - A `README.md` for each excluded folder stating "kept local only" so the vault links still have a landing page.
 - A pre-commit check (`scripts/privacy_guard.py`) that fails if a file under an excluded folder is staged, or if staged text matches a short deny list David controls locally (kept outside the repo).
 - Repo `README.md` that states what the project is and how to install it, with no personal details.
@@ -96,15 +96,16 @@ Produces:
 - `tests/acceptance/` with one file per workflow (33 files), each holding the synthetic input, the expected behaviour and blank fields for actual output, date, reviewer, pass/fail and remediation, matching the register's required fields.
 - `scripts/test_report.py`, which rolls those files up into the "Runtime" column of the Constitutional Compliance Register.
 - A suggested order: run the six safety-critical tests first (84118, 84119, 84104, 84122, 84113, 84116), then the verification tests (62484, 84121, 84108, 62486), then the rest.
-- If Decision 3 chooses automation: a script that runs each scenario against the Claude API with the bundle as context, saves the raw output, and leaves pass/fail to a human reviewer.
 
 Done when: the 33 test files exist, and recording one sample result updates the register correctly.
 
 ### Step 6. Install on the iMac
 
 Produces:
-- `docs/install-imac.md` with exact steps: clone the repo to a chosen folder, copy the four personal-record folders from the original v2.0 archive into `vault/` (Git ignores them), run the bundle script, upload the bundle to a private Claude Project, and run the first acceptance tests.
+- `docs/install-imac.md` with exact steps: clone the repo to a chosen folder, move the four personal-record folders from the phone into the vault folder (Git ignores them), run the bundle script, upload the bundle to a private Claude Project, and run the first acceptance tests.
 - A backup note: the personal-record folders are not in Git, so they need their own backup (for example Time Machine), which David confirms is active.
+
+The repository is made private before cloning.
 
 Done when: David has cloned the repo on the iMac, the personal folders sit in place untracked (`git status` shows nothing to commit), and the Claude Project answers a routing question without a prompt ID (Claude Setup step 4).
 
@@ -115,10 +116,23 @@ Done when: David has cloned the repo on the iMac, the personal folders sit in pl
 - Any connection to calendar, task manager, email, Salesforce or other external systems. The package requires authorization before external actions and forbids autonomous Salesforce changes.
 - Verifying medical records. Implementation Roadmap step 1 is David's own task with his clinicians, and it runs in parallel with this build. Nothing in this build waits on it, and nothing in it should delay medical care.
 
-## 5. Decisions David needs to make
+## 5. Decisions (made 2026-12-12)
 
-1. **Where the system-design layer lives.** The constitution and some prompts contain personal context. Options: (a) make this repository private before step 2, then import the full system-design layer; (b) keep it public and import only fully generic files, with personal-context files kept local like the personal records. *Recommendation: (a), make the repo private before step 2.*
-2. **Where personal records are kept on the iMac.** Options: local-only inside the vault folder and ignored by Git (planned default), or a separate private repository, or an encrypted disk image. *Recommendation: local-only, with Time Machine backup confirmed.*
-3. **How runtime acceptance tests are run.** Options: by hand in a private Claude Project (free, slower), or scripted through the Claude API (faster, needs an API key and has usage cost; outputs still reviewed by David). *Recommendation: by hand for the six safety-critical tests first, then decide.*
-4. **Naming.** Keep the vault folder as "Personal Cognitive Operating System", or rename it to match the mission ("Personal Cognitive and Neurological Operating System"). Renaming changes paths in the Knowledge Manifest, so it is easiest before step 2. *Recommendation: keep "PCNOS" as the repo name and rename the vault folder before import.*
-5. **Who reviews changes.** Change Control requires a named reviewer for each change. Confirm whether David is the sole reviewer, or whether a clinician or another person reviews safety-related workflow changes. *Recommendation: David reviews everything; clinician review for any change to 84115 to 84118.*
+1. **Repository visibility.** David will make the repository private when he is back at his iMac. Until then the work runs here, and David chose to import the system files while the repository is still public. Personal-record folders stay out of Git either way.
+2. **Personal records.** They stay on David's phone until he reaches his office, then move to the iMac by AirDrop into the ignored folders (see `docs/install-imac.md`, step 3). They are never committed.
+3. **Acceptance tests.** All 33 run in this Claude project, the six safety-critical tests first. No Claude API key is needed.
+4. **Naming.** The vault folder is renamed to "Personal Cognitive and Neurological Operating System" on import. Knowledge Manifest paths are relative to the vault, so they are unaffected.
+5. **Reviewer.** David is the only reviewer for every change, including the safety workflows.
+
+## 6. Build status
+
+All work is on one pull request, because this project works from a single branch.
+
+| Step | Status | Where |
+|---|---|---|
+| 1. Skeleton and privacy guard | Built | `.gitignore`, `.githooks/pre-commit`, `scripts/privacy_guard.py`, placeholder READMEs |
+| 2. Import v2.0 system files | Built | Vault folder; 107 files imported, 20 personal-record files left out |
+| 3. Static checks and CI | Built | `scripts/check_package.py`, `.github/workflows/checks.yml`, `tests/` |
+| 4. Claude upload bundle | Built | `scripts/build_claude_bundle.py` (38 files: 5 core + 33 workflows) |
+| 5. Acceptance test kit | Built; tests running in this project | `scripts/make_test_kit.py`, `scripts/test_report.py` |
+| 6. Install on the iMac | Waiting on David | `docs/install-imac.md` |
