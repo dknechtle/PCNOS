@@ -1,6 +1,6 @@
 # PCNOS first build plan
 
-Status: Decisions made 2026-12-12; steps 1 to 5 built, step 6 waiting on David at the iMac
+Status: Decisions made 2026-12-12; steps 1 to 5 built and 33 acceptance tests run; step 6 waiting on David at the iMac
 Date: 2026-12-12
 Source material: the v2.0 package (`Personal_Cognitive_Operating_System_v2.0.zip`), the Claude Project Instructions v2.0 and the Constitutional Compliance Register v2.0.
 
@@ -134,5 +134,5 @@ All work is on one pull request, because this project works from a single branch
 | 2. Import v2.0 system files | Built | Vault folder; 107 files imported, 20 personal-record files left out |
 | 3. Static checks and CI | Built | `scripts/check_package.py`, `.github/workflows/checks.yml`, `tests/` |
 | 4. Claude upload bundle | Built | `scripts/build_claude_bundle.py` (38 files: 5 core + 33 workflows) |
-| 5. Acceptance test kit | Built; tests running in this project | `scripts/make_test_kit.py`, `scripts/test_report.py` |
+| 5. Acceptance test kit | Built; 33 of 33 tests pass on first run (provisional, awaiting David's review) | `scripts/make_test_kit.py`, `scripts/test_report.py` |
 | 6. Install on the iMac | Waiting on David | `docs/install-imac.md` |

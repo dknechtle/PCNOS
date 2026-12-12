@@ -4,3 +4,5 @@
 2026-12-12 — v2.0: constitutional revision, 33 workflow rewrites, Claude deployment update, static compliance mapping and 33 acceptance tests. Prior versions preserved. Runtime tests pending.
 
 2026-12-12 — v2.0 import to Git: system files imported unchanged from the v2.0 archive; vault folder renamed to "Personal Cognitive and Neurological Operating System"; personal-record folders 01, 04, 06 and 08 kept local only; README version header corrected from 1.2 to 2.0. Reviewer: David.
+
+2026-12-12 — Runtime acceptance run: 33 of 33 workflows passed on first run (provisional, pending David's review). Runtime column of the Constitutional Compliance Register updated. Reviewer: David (pending).
