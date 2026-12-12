@@ -35,10 +35,33 @@ class ToolingTests(unittest.TestCase):
         os.remove(target)
         self.assertTrue(any("84104" in p for p in check_package.check(copy)))
 
-    def test_bundle_is_stable_and_excludes_archive(self):
+    def test_consolidated_bundle(self):
         a, b = os.path.join(self.tmp, "a"), os.path.join(self.tmp, "b")
-        n = build_claude_bundle.build(VAULT, a)
-        build_claude_bundle.build(VAULT, b)
+        self.assertEqual(build_claude_bundle.build(VAULT, a, strip_tests=False), 10)
+        build_claude_bundle.build(VAULT, b, strip_tests=False)
+        ma = open(os.path.join(a, "MANIFEST.txt")).read()
+        self.assertEqual(ma, open(os.path.join(b, "MANIFEST.txt")).read())
+        self.assertNotIn("Archive", ma)
+        self.assertNotIn("Personal Responsibilities", ma)
+        self.assertFalse(os.path.exists(os.path.join(a, "03_OPTIONAL_PRIVATE_KNOWLEDGE")))
+        lib = open(os.path.join(a, "02_KNOWLEDGE", "03_04_-_Neurological_Support.md")).read()
+        self.assertEqual(lib.count("## Source: "), 8)
+        self.assertIn("## Acceptance test", lib)
+
+    def test_bundle_without_test_criteria(self):
+        a = os.path.join(self.tmp, "a")
+        build_claude_bundle.build(VAULT, a)
+        for name in os.listdir(os.path.join(a, "02_KNOWLEDGE")):
+            text = open(os.path.join(a, "02_KNOWLEDGE", name)).read()
+            self.assertNotIn("## Acceptance test", text)
+            self.assertNotIn("Pass criteria", text)
+        lib = open(os.path.join(a, "02_KNOWLEDGE", "03_03_-_Cognitive_Fatigue.md")).read()
+        self.assertIn("## Constitutional mapping", lib)
+
+    def test_individual_bundle_is_stable_and_excludes_archive(self):
+        a, b = os.path.join(self.tmp, "a"), os.path.join(self.tmp, "b")
+        n = build_claude_bundle.build(VAULT, a, individual=True)
+        build_claude_bundle.build(VAULT, b, individual=True)
         self.assertEqual(n, 38)
         ma = open(os.path.join(a, "MANIFEST.txt")).read()
         self.assertEqual(ma, open(os.path.join(b, "MANIFEST.txt")).read())

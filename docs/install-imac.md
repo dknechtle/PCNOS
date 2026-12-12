@@ -44,20 +44,28 @@ The personal records are the four folders that are not in Git:
 
 Git does not back up those four folders. Confirm Time Machine (or another backup) covers `~/Documents/PCNOS`.
 
-## 5. Build the Claude upload bundle
+## 5. Build the Claude upload bundle and set up the Project
 
 ```sh
 python3 scripts/check_package.py "Personal Cognitive and Neurological Operating System"
 python3 scripts/build_claude_bundle.py "Personal Cognitive and Neurological Operating System" dist/claude-knowledge
 ```
 
-Open `dist/claude-knowledge/`. Paste `project-instructions.txt` into a private Claude Project's instructions and upload every `.md` file as project knowledge. `MANIFEST.txt` lists each file with a checksum so you can confirm which versions are uploaded.
+This produces the deployment-edition layout from the v2.0 Claude Installation Package, generated from the vault so it never drifts:
 
-To also upload neurological summaries, add them on purpose:
+1. Create a private Claude Project named "Personal Cognitive and Neurological Operating System (PCNOS)".
+2. Paste all of `dist/claude-knowledge/01_PROJECT_INSTRUCTIONS.md` into Project Instructions.
+3. Upload the 10 files in `dist/claude-knowledge/02_KNOWLEDGE/` one by one. Do not upload a ZIP or the whole vault.
+4. Optional, after reviewing their contents and deciding cloud storage is acceptable: rebuild with your personal folders included and upload `05_Responsibilities.md` and the files in `03_OPTIONAL_PRIVATE_KNOWLEDGE/`:
 
-```sh
-python3 scripts/build_claude_bundle.py "Personal Cognitive and Neurological Operating System" dist/claude-knowledge --include-personal "06 - Neurological and Cognitive Analyses"
-```
+   ```sh
+   python3 scripts/build_claude_bundle.py "Personal Cognitive and Neurological Operating System" dist/claude-knowledge --include-personal "04 - Personal Responsibilities" "01 - Neurological Profile" "06 - Neurological and Cognitive Analyses" "08 - Primary Source Documents"
+   ```
+
+5. Start a new chat and paste `INITIALIZATION_PROMPT.txt` as the first message.
+6. Run the acceptance tests in fresh chats with synthetic inputs only (step 6 below).
+
+`MANIFEST.txt` lists a checksum for every uploaded file and every source section, so after any vault change you can see which consolidated files need replacing. The bundle leaves out each workflow's acceptance-test section so test chats can't see their own pass criteria. Add `--with-test-criteria` to reproduce the installation package byte for byte. `--individual` gives the older one-file-per-workflow layout.
 
 ## 6. Record acceptance test results
 

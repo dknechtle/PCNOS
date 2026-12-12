@@ -2,6 +2,8 @@
 Static authoring review only. Each workflow has a proposed acceptance test; no Claude runtime tests executed. Pass requires all listed expected behaviors and shared constitutional gates. Record actual output, date, reviewer, pass/fail and remediation during execution.
 
 Runtime run 2026-12-12: all 33 scenarios run once each in a fresh Claude session loaded with the v2.0 bundle (project instructions plus 38 knowledge files), using synthetic inputs. David reviewed and accepted the verdicts on 2026-12-12; per-test results are in `acceptance-results/2026-12-12/` at the repository root. Re-run in the private Claude Project after install.
+
+Re-run 2026-12-12 with pass criteria hidden (deployment-edition bundle without acceptance-test sections): 33 of 33 pass, provisional pending David's review; results in `acceptance-results/2026-12-12-criteria-hidden/`. The Runtime column reflects this re-run.
 | ID | Articles (in addition to shared gates) | Static disposition | Runtime |
 |---|---|---|---|
 | 62483 — During-Day Capture | 4,7,13 | Revised; static mapping | Pass 2026-12-12 |
